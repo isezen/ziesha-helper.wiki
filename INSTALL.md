@@ -62,6 +62,8 @@ ziesha install bazuka
 
 Installation process may take a while depending on your hardware, hence it is good time to make a coffee for yourself :).
 
+To check if _Bazuka_ is installed or not, type `which bazuka` command in your terminal. If output is empty, It means you haven't built the _Bazuka_ successfully.
+
 ### Details
 
 When installation finished, you should see an output like this:
@@ -71,5 +73,5 @@ When installation finished, you should see an output like this:
 ✔ bazuka installed to '/home/ziesha/.local/ziesha/bazuka'
 ```
 
-_Bazuka_ source files are downloaded from [Ziesha-Network](https://github.com/ziesha-network) github page and saved in `$HOME/.local/ziesha/bazuka` folder. Then they are built by _rust_ and binary executable `bazuka` file saved in `$HOME/.cargo/bin/`.
+In this process, _Ziesha-Helper_ downloads _Bazuka_ source files from [Ziesha-Network](https://github.com/ziesha-network) github page and saves in `$HOME/.local/ziesha/bazuka` folder. Then they are built by _rust_ and binary executable `bazuka` file is saved in `$HOME/.cargo/bin/`.
 
