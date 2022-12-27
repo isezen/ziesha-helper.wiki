@@ -1,7 +1,7 @@
 
 :hammer_and_wrench: **A work-in-progress** :hammer_and_wrench:
 
-This doc assumes you know how to use the CLI. Using the CLI is the best way to troubleshoot (and to do everything Ziesha-Helper too). The [Quick Start Guide](Quick-Start-Guide.md) and [CLI Commands Reference](CLI-Commands-Reference.md) have useful info to get you familiar with the CLI.
+This doc assumes you know how to use the CLI. Using the CLI is the best way to troubleshoot (and to do everything Ziesha-Helper too). The [Quick Start Guide](Quick-Start-Guide) and [CLI Commands Reference](CLI-Commands-Reference) have useful info to get you familiar with the CLI.
 
 ## Where to Find Things
 The file structure for Linux and macOS. 
