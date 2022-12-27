@@ -6,6 +6,19 @@ Official source repositories can be found on [Ziesha-Network Github](https://git
 
 Ziesha-blockchain only supports Linux operating system at the moment.
 
+Installation of _Bazuka_, _Uzi-Miner_, _Uzi-Pool_ and _Zoro_ may take a while depending on your hardware, hence it is good time to make a coffee while installing :).
+
+**NOTE:** To check if a tool is installed properly or not, type `which tool_name` command in your terminal after installation.
+
+For instance, to check if _bazuka_ installed, run the command below:
+
+```sh
+which bazuka
+```
+
+If output is empty, It means you haven't built the _Bazuka_ successfully.
+
+
 ## Ziesha-Helper
 
 _Ziesha-Helper_ is a bash script to manage Ziesha-blockchain infrastructure. You can install and manage Ziesha tools easily by _Ziesha-Helper_.
@@ -60,10 +73,6 @@ _Bazuka_ is brain of _Ziesha-blockhain_ and you need to install it to get a wall
 ziesha install bazuka
 ```
 
-Installation process may take a while depending on your hardware, hence it is good time to make a coffee for yourself :).
-
-To check if _Bazuka_ is installed or not, type `which bazuka` command in your terminal. If output is empty, It means you haven't built the _Bazuka_ successfully.
-
 ### Details
 
 When installation finished, you should see an output like this:
@@ -74,4 +83,31 @@ When installation finished, you should see an output like this:
 ```
 
 In this process, _Ziesha-Helper_ downloads _Bazuka_ source files from [Ziesha-Network](https://github.com/ziesha-network) github page and saves in `$HOME/.local/ziesha/bazuka` folder. Then they are built by _rust_ and binary executable `bazuka` file is saved in `$HOME/.cargo/bin/`.
+
+## Uzi-Miner
+
+**Minimum Specs**
+
+The minimum supported specs are that of the Raspberry Pi 4, 4GB model
+
+* Quad core 1.5Ghz CPU (must be 64 bit)
+* 4 GB Ram
+* 20GB of free space (at least)
+
+_Uzi-Miner_ is official software of _Ziesha-Network_ to keep safe the blockchain. Although minimum specs are specified, usually you will want to use an high-end computer which has high number of CPUs to maximize your block rewards.To install, _Uzi-Miner_, run the command below in your terminal:
+
+```sh
+ziesha install uzi-miner
+```
+
+### Details
+
+When installation finished, you should see an output like this:
+
+```
+⚡ Building uzi-miner...
+✔ uzi-miner installed to '/home/ziesha/.local/ziesha/uzi-miner'
+```
+
+In this process, _Ziesha-Helper_ downloads _uzi-miner_ source files from [Ziesha-Network](https://github.com/ziesha-network) github page and saves in `$HOME/.local/ziesha/bazuka` folder. Then they are built by _rust_ and binary executable `uzi-miner` file is saved in `$HOME/.cargo/bin/`.
 
