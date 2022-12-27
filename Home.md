@@ -1,6 +1,6 @@
 # Ziesha-Helper wiki
 
-* [Home](Home.md)
+* [Home](Home)
 * [Beginners Guide](Beginners-Guide.md)
 * [Install instructions](INSTALL.md)
 * [Quick Start Guide](Quick-Start-Guide.md)
