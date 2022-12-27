@@ -1,13 +1,75 @@
 **Make sure you are downloading Ziesha software from the [Ziesha-Network](https://github.com/ziesha-network) github page. Do not use any other download source.**
 
-Official installer links can be found on [Ziesha-Network Github](https://github.com/ziesha-network).
+Official source repositories can be found on [Ziesha-Network Github](https://github.com/ziesha-network).
 
 ---
-To install the ziesha-blockchain, follow the instructions according to your operating system.
 
-## Minimum Specs for Bazuka
+Ziesha-blockchain only supports Linux operating system at the moment.
+
+## Ziesha-Helper
+
+_Ziesha-Helper_ is a bash script to manage Ziesha-blockchain infrastructure. You can install and manage Ziesha tools easily by _Ziesha-Helper_.
+
+To install Ziesha Helper, just copy & paste following command in your terminal window. It will make required adjustments and install _Ziesha-Helper_ on your system.
+
+```sh
+curl -s https://raw.githubusercontent.com/isezen/ziesha-helper/main/ziesha | bash && . ~/.profile
+```
+
+After installation, you can check if _Ziesha-Helper_ is installed properly by typing `which ziesha` command on terminal window. If output is empty, it means that you could not install _Ziesha-Helper_.
+
+
+## Rust
+
+Ziesha-blockchain requires _rust_ toolchain to run which is first to be installed. Simply, run the command below in your terminal:
+
+```sh
+ziesha install rust
+```
+
+This will install _rust_ on your system. After installation you will see an output as below:
+
+```
+Rust is installed now. Great!
+
+To get started you may need to restart your current shell.
+This would reload your PATH environment variable to include
+Cargo's bin directory ($HOME/.cargo/bin).
+
+To configure your current shell, run:
+source "$HOME/.cargo/env"
+```
+
+_Rust_ installation will add `. "$HOME/.cargo/env"` in your `.profile` file, however, if it is not added, you will need to add it manually. You can use `nano` or your favorite text editor to edit `.profile` file.
+
+**NOTE:** If you are using another _shell_ than _bash_, you may need to make required adjustments in your shell's specific profile file.
+
+## Bazuka
+
+**Minimum Specs**
+
 The minimum supported specs are that of the Raspberry Pi 4, 4GB model
 
 * Quad core 1.5Ghz CPU (must be 64 bit)
 * 4 GB Ram
-* 100GB of free space
+* 20GB of free space (at least)
+
+_Bazuka_ is brain of _Ziesha-blockhain_ and you need to install it to get a wallet address. Just run the following command in your terminal:
+
+```sh
+ziesha install bazuka
+```
+
+Installation process may take a while depending on your hardware, hence it is good time to make a coffee for yourself :).
+
+### Details
+
+When installation finished, you should see an output like this:
+
+```
+⚡ Building bazuka...
+✔ bazuka installed to '/home/ziesha/.local/ziesha/bazuka'
+```
+
+_Bazuka_ source files are downloaded from [Ziesha-Network](https://github.com/ziesha-network) github page and saved in `$HOME/.local/ziesha/bazuka` folder. Then they are built by _rust_ and binary executable `bazuka` file saved in `$HOME/.cargo/bin/`.
+
